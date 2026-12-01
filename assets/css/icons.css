@@ -1,0 +1,28 @@
+/* VELTRIXS icon system — self-contained SVG, existing lime/charcoal palette. */
+.vx-icon{display:inline-block;width:1.15em;height:1.15em;flex:0 0 auto;vertical-align:middle;color:inherit;overflow:visible}
+.site-footer .new-grid a.vx-icon-link{display:inline-flex;align-items:flex-start;gap:9px;max-width:100%;line-height:1.5;transition:color .2s}
+.site-footer .vx-icon-link .vx-icon{width:17px;height:17px;margin-top:2px;color:#c9f47a}
+.vx-link-label{min-width:0;overflow-wrap:anywhere}
+.site-footer .new-grid a.vx-icon-link:hover{color:#c9f47a}
+.site-footer .footer-bottom a.vx-icon-link{display:inline-flex!important;align-items:center;gap:6px}
+.site-footer .social-icons{flex-wrap:wrap;gap:10px}
+.site-footer .social-icons a{transition:background .2s,color .2s,transform .2s}
+.site-footer .social-icons a:hover{transform:translateY(-3px)}
+.site-footer a:focus-visible,.vx-action:focus-visible{outline:2px solid #c9f47a;outline-offset:4px}
+.service-icon .vx-icon{width:25px;height:25px}
+.vx-card-icon{margin-bottom:2px}
+.section-light .vx-card-icon{background:#e5efda;color:#263d1b;border:1px solid #cbdcbe}
+.vx-action{gap:9px!important;align-items:center;max-width:100%}
+.vx-action .vx-icon{width:16px;height:16px}
+.vx-action-icon{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.project-open .vx-icon{width:18px;height:18px}
+.mobile-nav a.vx-icon-link{justify-content:flex-start;gap:12px}
+.mobile-nav a.vx-icon-link .vx-icon{width:19px;height:19px;color:#c9f47a}
+.vx-field-label{display:inline-flex;align-items:center;gap:8px}
+.vx-field-label .vx-icon{width:17px;height:17px;color:#42563a}
+main a.vx-icon-link{display:inline-flex;align-items:center;gap:6px}
+.whatsapp-float span{display:inline-flex;align-items:center;gap:5px}
+.whatsapp-float span .vx-icon{width:12px;height:12px}
+@media(prefers-reduced-motion:reduce){.site-footer .social-icons a{transition:none}.site-footer .social-icons a:hover{transform:none}}
+/* Leave room for the fixed WhatsApp shortcut at the end of the page. */
+@media(min-width:481px){.site-footer{padding-bottom:86px}}

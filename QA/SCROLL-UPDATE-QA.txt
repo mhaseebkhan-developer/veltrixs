@@ -1,0 +1,5 @@
+VELTRIXS scroll and contact update — 2026-12-01
+
+Updated all 21 public HTML pages: phone display, telephone links, WhatsApp links and organization schema.
+Added one-time scroll reveal entrances, staggered cards, mobile-specific motion and reduced-motion/keyboard support.
+Chromium inline-assets harness: all 21 pages checked at 1440x900 and 390x844; every registered visible element revealed during scrolling; no page JavaScript errors or horizontal overflow. Homepage reduced-motion and no-JS fallbacks checked. Local navigation was blocked by the browser environment, so direct URL navigation, remote assets, live hosting, WhatsApp delivery and form delivery were not tested. Existing Formspree endpoint unchanged. Existing QA screenshots and QA-REPORT.txt are historical (pre-update).
